@@ -1,0 +1,50 @@
+.a
+{
+    background-color: blue;
+    color: pink;
+    
+    margin: 5px;
+    border-style: ridge;
+    border-color: pink;
+    text-shadow: 0lh;
+    display: flex;
+    justify-content:space-between;
+    text-align: center;
+    
+}
+.b
+{
+    background-color: cornflowerblue;
+    margin: 5px;
+    height: 35px;
+    color: #992aa5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-shadow: 2px;
+    border-style: ridge;
+    border-color: cornflowerblue;
+     border-radius: 25px;
+    margin-left: 10px;
+}
+nav a{
+    text-decoration: none;
+   
+}
+.w
+
+{
+    margin: 10px;
+    border-style: hidden;
+    
+}
+body
+{
+    background-image: url(img2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.m
+{
+    display: flex;
+}

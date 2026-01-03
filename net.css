@@ -1,0 +1,79 @@
+.logo
+{
+    background-color: blue;
+    color: pink;
+    
+    margin: 5px;
+    border-style: ridge;
+    border-color: pink;
+    text-shadow: 0lh;
+    display: flex;
+    justify-content:space-between;
+    text-align: center;
+    
+}
+.nav
+{
+    background-color: cornflowerblue;
+    margin: 5px;
+    height: 35px;
+    color: #992aa5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-shadow: 2px;
+    border-style: ridge;
+    border-color: cornflowerblue;
+     border-radius: 25px;
+    margin-left: 10px;
+}
+nav a{
+    text-decoration: none;
+   
+}
+
+
+
+
+
+
+
+.g{
+    background-color:rgb(154, 143, 188);
+    color: rgb(0, 106, 255);
+    text-align: center;
+    margin: 10px;
+    border: 11px;
+    border-color:rgb(48, 34, 139);
+    border-style:groove;
+
+}
+body
+{
+    background-color: rgb(205, 241, 255);
+}
+.a
+{
+    margin: 10px;
+    width: 600px;
+    padding: 10px;
+    border: 5px;
+    border-style: solid;
+    border-color:rgb(0, 62, 100);
+    display: flex;
+    background-color:rgb(143, 157, 188);
+    flex-wrap: wrap;
+}
+.b{
+    width: 190px;
+    
+    border: 2px;
+    border-color:rgb(47, 62, 107);
+    border-style: ridge;
+    margin: 3px;
+}
+.g
+{
+    border-color: blue;
+    border-style:groove;
+}
